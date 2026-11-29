@@ -51,6 +51,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0002-add-two-numbers) |
+| [0029-divide-two-integers](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0029-divide-two-integers) |
 | [0070-climbing-stairs](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0507-perfect-number) |
@@ -247,6 +248,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0029-divide-two-integers) |
 | [0137-single-number-ii](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0231-power-of-two) |
