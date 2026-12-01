@@ -9,6 +9,7 @@
 | [0137-single-number-ii](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0137-single-number-ii) |
 | [0414-third-maximum-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0860-lemonade-change) |
 | [0977-squares-of-a-sorted-array](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -87,6 +88,7 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0860-lemonade-change) |
 | [1833-maximum-ice-cream-bars](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
