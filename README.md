@@ -9,6 +9,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0137-single-number-ii) |
 | [0414-third-maximum-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0860-lemonade-change) |
 | [0977-squares-of-a-sorted-array](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -70,6 +71,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0070-climbing-stairs) |
+| [0435-non-overlapping-intervals](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -90,6 +92,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0860-lemonade-change) |
 | [1833-maximum-ice-cream-bars](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
@@ -99,6 +102,7 @@
 | ------- |
 | [0148-sort-list](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0148-sort-list) |
 | [0414-third-maximum-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
