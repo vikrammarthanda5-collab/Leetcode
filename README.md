@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0001-two-sum) |
 | [0055-jump-game](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0057-insert-interval) |
 | [0128-longest-consecutive-sequence](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0137-single-number-ii) |
@@ -101,6 +102,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0148-sort-list) |
 | [0414-third-maximum-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -270,5 +272,6 @@
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
