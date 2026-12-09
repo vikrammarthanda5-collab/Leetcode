@@ -17,6 +17,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1470-shuffle-the-array](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1470-shuffle-the-array) |
@@ -252,6 +253,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2485-find-the-pivot-integer](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2485-find-the-pivot-integer) |
 ## Tournament Sort
 |  |
@@ -274,4 +276,8 @@
 | ------- |
 | [0056-merge-intervals](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0455-assign-cookies) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
