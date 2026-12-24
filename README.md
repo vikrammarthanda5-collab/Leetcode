@@ -200,6 +200,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## String Matching
 |  |
@@ -250,6 +251,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -312,4 +314,5 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
