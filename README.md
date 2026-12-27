@@ -71,6 +71,7 @@
 | [0029-divide-two-integers](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0029-divide-two-integers) |
 | [0070-climbing-stairs](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0728-self-dividing-numbers) |
@@ -321,4 +322,8 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
