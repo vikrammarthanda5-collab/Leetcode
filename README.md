@@ -30,6 +30,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2788-split-strings-by-separator](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2788-split-strings-by-separator) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -108,6 +109,7 @@
 | [0455-assign-cookies](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0860-lemonade-change) |
 | [1833-maximum-ice-cream-bars](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
@@ -124,6 +126,7 @@
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1833-maximum-ice-cream-bars](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2974-minimum-number-game](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2974-minimum-number-game) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -196,6 +199,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Queue
 |  |
 | ------- |
@@ -222,6 +226,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2974-minimum-number-game](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2974-minimum-number-game) |
 ## Simulation
 |  |
@@ -278,6 +283,7 @@
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2485-find-the-pivot-integer](https://github.com/vikrammarthanda5-collab/Leetcode/tree/master/2485-find-the-pivot-integer) |
 ## Tournament Sort
 |  |
